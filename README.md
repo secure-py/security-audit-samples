@@ -12,3 +12,5 @@ Instead of auditing blueprints in isolation, this methodology tests the live sys
 * **Actionable Deliverables:** CVSS-scored executive report, copy-paste YAML remediations for devs, findings walkthrough, and follow-up recheck.
 
 *The sample report in this repository demonstrates the structure, depth, and remediation format of such an assessment.*
+
+**[View Sample Report (PDF)](./samples/sample_report.pdf)**
