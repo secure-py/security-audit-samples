@@ -1,17 +1,31 @@
-## Cloud-Native & Container Security Audits
+## In-Container Assumed-Breach Assessments
 
-**Expose Real-World Attack Paths with In-Container Assumed-Breach Assessments**
+**Expose Real-World Attack Paths Your Scanner Is Probably Missing**
 
-While traditional static scanners have their place, they only evaluate components in isolation. But in complex cloud environments critical breaches rarely stem from a single vulnerability or misconfiguration - they emerge at runtime when multiple minor flaws chain together across layers.
+While traditional static and agent-based scanners have their place, 
+they often only inspect blueprints in isolation or wait for incidents to 
+happen. In complex cloud environments, critical breaches rarely stem 
+from a single flaw - they emerge when minor misconfigurations chain 
+together across layers, enabling container escapes, privilege 
+escalations, and data exposure. 
 
-Instead of auditing blueprints in isolation, this methodology tests the live system from the inside out, adopting an attacker's exact runtime perspective:
+This methodology adopts an attacker's exact runtime perspective, focusing on enumeration and living-off-the-land techniques, to uncover these paths before they are exploited. 
 
 * **Low-Friction & Safe:** Single open-source Go binary deployed via standard `kubectl`/`docker` (`cp`/`exec`/`debug`) - no `cluster-admin` needed, strictly read-only, in-memory secret redaction, shoulder-watching welcome.
 * **Enterprise Scale & Environments:** Scales to 200+ containers; supports distroless, hardened, and air-gapped setups; remote and onsite assessments supported.
 * **Real-World Precision:** False-positive filtering and exploit-chain analysis across OS privileges, CRI sockets, network boundaries, and Kubernetes API & RBAC.
-* **Actionable Deliverables:** CVSS-scored executive report, copy-paste YAML remediations for devs, findings walkthrough, and follow-up recheck.
+* **Structured Reporting:** CVSS-scored executive report, copy-paste YAML remediations for devs and clear technical walkthroughs.
 
-*The sample report in this repository demonstrates the structure, depth, and remediation format of such an assessment.*
+The sample report in this repository demonstrates the structure, depth, 
+and remediation format of such an assessment, showcasing two critical exploit chains:
+
+* **Container escape:** A container running as root combined with a mounted CRI socket.
+* **Data exposure:** A pod with excessive RBAC permissions able to read secrets containings password.
+
+Both attacks combine two separate misconfigurations. Static scanners 
+would only flag isolated anomalies without seeing their combined 
+impact, while agent-based tools only alert once an exploit is already 
+underway.
 
 **[View Sample Report (PDF)](./samples/sample_report.pdf)**
 
