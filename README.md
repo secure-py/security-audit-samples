@@ -14,3 +14,10 @@ Instead of auditing blueprints in isolation, this methodology tests the live sys
 *The sample report in this repository demonstrates the structure, depth, and remediation format of such an assessment.*
 
 **[View Sample Report (PDF)](./samples/sample_report.pdf)**
+
+---
+
+### Author & Contact
+
+Created by **Florian Krutzler** — Cloud-Native Security Engineer.  
+Open for technical exchange and feedback via [LinkedIn](https://www.linkedin.com/in/florian-krutzler-b546253b9/).
