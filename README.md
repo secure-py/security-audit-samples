@@ -1,6 +1,6 @@
 ## In-Container Assumed-Breach Assessments
 
-**Expose Real-World Attack Paths Your Scanner Is Probably Missing**
+**Expose Real-World Attack Paths Your Security Scanner Is Probably Missing**
 
 While traditional static and agent-based scanners have their place, 
 they often only inspect blueprints in isolation or wait for incidents to 
