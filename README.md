@@ -29,6 +29,14 @@ underway.
 
 **[View Sample Report (PDF)](./samples/sample_report.pdf)**
 
+Another sample report showcases an **AWS** environment:
+
+* **Cloud boundary pivot (AWS IMDS):** A workload with unrestricted network reachability to the host's metadata service (`169.254.169.254`) combined with exposed credentials and bootstrap secrets in `user-data`.
+
+In most cases, agent-based security tools will not detect this activity, as a standard HTTP GET request to the local metadata endpoint blends into legitimate cloud traffic. Even if subsequent misuse is flagged later, it is already too late—the attacker has already exfiltrated the credentials or bootstrap secrets.
+
+**[View Sample Report (PDF)](./samples/sample_report_2.pdf)**
+
 ---
 
 ### Author & Contact
