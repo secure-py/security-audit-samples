@@ -11,8 +11,8 @@ escalations, and data exposure.
 
 This methodology adopts an attacker's exact runtime perspective, focusing on enumeration and living-off-the-land techniques, to uncover these paths before they are exploited. 
 
-* **Low-Friction & Safe:** Single open-source Go binary deployed via standard `kubectl`/`docker` (`cp`/`exec`/`debug`) - no `cluster-admin` needed, strictly read-only, in-memory secret redaction, live-observation welcome.
-* **Enterprise Scale & Environments:** Scales to 200+ containers; supports distroless, hardened, and air-gapped setups; suitable for remote and onsite assessments.
+* **Low-Friction & Safe:** Single open-source Go binary deployed via standard `kubectl`/`docker` (`cp`/`exec`/`debug`) - no `cluster-admin` needed, strictly read-only, in-memory secret redaction.
+* **Scales to 200+ containers:** supports distroless, hardened, and air-gapped setups; suitable for remote and onsite assessments.
 * **Real-World Precision:** False-positive filtering and exploit-chain analysis across OS privileges, CRI sockets, network boundaries, and Kubernetes API & RBAC.
 * **Structured Reporting:** CVSS-scored executive report, copy-paste YAML remediations for devs and clear technical walkthroughs.
 
